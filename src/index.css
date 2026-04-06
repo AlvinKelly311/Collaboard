@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@layer base {
+    body {
+      @apply transition-colors duration-300;
+    }
+    
+    /* When the 'dark' class is on the html tag, change the body background */
+    .dark body {
+      @apply bg-black text-white;
+    }
+  
+    /* Default light mode */
+    body {
+      @apply bg-white text-black;
+    }
+  }
